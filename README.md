@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/nithin-pathikonda" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com/u/NithinPathikonda/" target="_blank">
+  <a href="https://leetcode.com" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="mailto:nithinpathikonda360@gmail.com">
@@ -68,21 +68,17 @@
 
 ---
 
-### 📊 Coding & Activity Stats
+### 📊 Coding & Activity
 
 <p align="center">
-  <img src="https://github-readme-stats-anuraghazra.vercel.app/api?username=NithinPathikonda&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Nithin's GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=NithinPathikonda&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=NithinPathikonda&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="55%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-anuraghazra.vercel.app/api/top-langs/?username=NithinPathikonda&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" width="49%" />
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/NithinPathikonda/" target="_blank">
-    <img src="https://leetcard.jacoblin.cool/NithinPathikonda?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" width="85%" />
-  </a>
+  <img src="https://img.shields.io/badge/LeetCode-500%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode 500+" />
+  <img src="https://img.shields.io/badge/C%2B%2B20-Competitive%20Programming-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++ CP" />
+  <img src="https://img.shields.io/badge/Microservices-20%2B%20Production%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="Microservices" />
+  <img src="https://img.shields.io/badge/Agentic%20AI-LangGraph%20%7C%20MCP-8A2BE2?style=for-the-badge" alt="Agentic AI" />
 </p>
 
 ---
