@@ -1,9 +1,14 @@
 ## Nithin Pathikonda
 
-**Software Developer (SDE 1) at Hewlett Packard Enterprise, Bangalore**
-Backend and distributed systems in Go and Python, Kubernetes platform work, and agentic AI infrastructure (MCP, LangGraph).
+**Backend Engineer · Go, Python, Kubernetes · Distributed Systems · Agentic AI (MCP, LangGraph)**
+Software Developer (SDE 1) at Hewlett Packard Enterprise, Bangalore.
 
 [Portfolio](https://nithinpathikonda.github.io/) · [LinkedIn](https://www.linkedin.com/in/nithin-pathikonda) · [Email](mailto:nithinpathikonda360@gmail.com)
+
+| Role | Company | Dates |
+| :--- | :--- | :--- |
+| Software Developer (SDE 1) | Hewlett Packard Enterprise | Oct 2024 – present |
+| Software Engineering Intern, Automation & AI Systems | Hewlett Packard Enterprise | Feb 2024 – Sep 2024 |
 
 ---
 
@@ -14,6 +19,7 @@ Backend and distributed systems in Go and Python, Kubernetes platform work, and 
 - **Agentic AI:** Built Model Context Protocol (MCP) servers that expose Trino and AWS RDS to LLM agents, with LangGraph multi-agent routing at 99.2% task-completion reliability.
 - **Data and ML:** Own Dgraph ingestion pipelines behind an enterprise knowledge graph, and an XGBoost hierarchical classifier (30+ classes, 500K+ records) with drift detection and automated retraining.
 - **Reliability:** Run 10+ Kubernetes CronJobs and health-monitoring services that removed 15+ hours/week of manual operations at 99.9% availability.
+- **Internship:** Built an evaluation framework for agentic AI workflows (tool-calling accuracy, determinism, reliability) and 75+ Pytest cases covering 40+ backend APIs, wired into CI/CD.
 
 ### Selected projects
 
