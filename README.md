@@ -25,10 +25,10 @@ Software Developer (SDE 1) at Hewlett Packard Enterprise, Bangalore.
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| [mcp-data-bridge](https://github.com/NithinPathikonda/mcp-data-bridge) | MCP database gateway for LLM agents: schema discovery, read-only guardrails, and multi-statement injection defense. | Python, FastMCP, Pydantic, asyncio |
+| [mcp-data-bridge](https://github.com/NithinPathikonda/mcp-data-bridge) | MCP database gateway for LLM agents: schema discovery, read-only guardrails, and multi-statement injection defense. | Python, FastAPI, Pydantic, SQLite |
 | [Engineering portfolio](https://nithinpathikonda.github.io/) ([source](https://github.com/NithinPathikonda/NithinPathikonda.github.io)) | Personal site with technical write-ups, e.g. [What are embeddings?](https://nithinpathikonda.github.io/blogs/what-are-embeddings.html) | HTML, CSS, JavaScript |
-| [Kanso (簡素)](https://nithinpathikonda.github.io/kanso/) | Minimalist iOS habit tracker built around the "never miss twice" rule. | iOS |
-| [fpair-ai-research-workbench](https://github.com/NithinPathikonda/fpair-ai-research-workbench) | Workbench that turns AI research papers into cross-paper syntheses and product specs. | Python, FastAPI, React, TypeScript |
+| [Rewove](https://play.google.com/store/apps/details?id=com.kanso.habits) | Offline-first habit tracker and focus timer built around the "never miss twice" rule. Live on Google Play (formerly Kanso). | React Native, Expo, TypeScript, Supabase |
+| fpair-ai-research-workbench (private) | Workbench that turns AI research papers into cross-paper syntheses and product specs. | Python, FastAPI, React, TypeScript |
 | [personal-open-router](https://github.com/NithinPathikonda/personal-open-router) | Local OpenAI-compatible proxy for OpenRouter free models, with spend alerts and a single secret store. | Python |
 
 ### Stack
