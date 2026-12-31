@@ -30,7 +30,6 @@ Software Developer (SDE 1) at Hewlett Packard Enterprise, Bangalore.
 | [Rewove](https://play.google.com/store/apps/details?id=com.kanso.habits) | Offline-first habit tracker and focus timer built around the "never miss twice" rule. Live on Google Play (formerly Kanso). | React Native, Expo, TypeScript, Supabase |
 | [build-vocab](https://github.com/NithinPathikonda/build-vocab) | Describe an idea vaguely and get the exact professional term: 1,414 terms across 37 fields, with connections, blueprints and live demos. Also works as a skill for coding agents. | Python, JavaScript, HTML |
 | [relentless-interviewer](https://github.com/NithinPathikonda/relentless-interviewer) | Voice-first AI interviewer that can question you on your own repository, tracks weak spots and brings them back on a schedule. | Python, JavaScript |
-| [nexus-control](https://github.com/NithinPathikonda/nexus-control) | Local program that connects coding agents to one shared memory and task board, with a live map and a leak check for keys. | Python, JavaScript |
 | [personal-open-router](https://github.com/NithinPathikonda/personal-open-router) | Local OpenAI-compatible proxy for OpenRouter free models, with spend alerts and a single secret store. | Python |
 
 ### Stack
