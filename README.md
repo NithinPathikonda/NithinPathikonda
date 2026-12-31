@@ -28,8 +28,9 @@ Software Developer (SDE 1) at Hewlett Packard Enterprise, Bangalore.
 | [mcp-data-bridge](https://github.com/NithinPathikonda/mcp-data-bridge) | MCP database gateway for LLM agents: schema discovery, read-only guardrails, and multi-statement injection defense. | Python, FastAPI, Pydantic, SQLite |
 | [Engineering portfolio](https://nithinpathikonda.github.io/) ([source](https://github.com/NithinPathikonda/NithinPathikonda.github.io)) | Personal site with technical write-ups, e.g. [What are embeddings?](https://nithinpathikonda.github.io/blogs/what-are-embeddings.html) | HTML, CSS, JavaScript |
 | [Rewove](https://play.google.com/store/apps/details?id=com.kanso.habits) | Offline-first habit tracker and focus timer built around the "never miss twice" rule. Live on Google Play (formerly Kanso). | React Native, Expo, TypeScript, Supabase |
-| fpair-ai-research-workbench (private) | Workbench that turns AI research papers into cross-paper syntheses and product specs. | Python, FastAPI, React, TypeScript |
-| build-vocab (private) | Skill for Claude Code and Google Antigravity that finds the exact professional word for a vague idea: 1,395 terms across 37 fields, plus a workflow for researching new ones. | Python, JavaScript |
+| [build-vocab](https://github.com/NithinPathikonda/build-vocab) | Describe an idea vaguely and get the exact professional term: 1,414 terms across 37 fields, with connections, blueprints and live demos. Also works as a skill for coding agents. | Python, JavaScript, HTML |
+| [relentless-interviewer](https://github.com/NithinPathikonda/relentless-interviewer) | Voice-first AI interviewer that can question you on your own repository, tracks weak spots and brings them back on a schedule. | Python, JavaScript |
+| [nexus-control](https://github.com/NithinPathikonda/nexus-control) | Local program that connects coding agents to one shared memory and task board, with a live map and a leak check for keys. | Python, JavaScript |
 | [personal-open-router](https://github.com/NithinPathikonda/personal-open-router) | Local OpenAI-compatible proxy for OpenRouter free models, with spend alerts and a single secret store. | Python |
 
 ### Stack
