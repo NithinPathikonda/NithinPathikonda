@@ -23,14 +23,14 @@ Software Developer (SDE 1) at Hewlett Packard Enterprise, Bangalore.
 
 ### Selected projects
 
-| Project | What it is | Stack |
+| Project | The problem and how it solves it | Stack |
 | :--- | :--- | :--- |
-| [mcp-data-bridge](https://github.com/NithinPathikonda/mcp-data-bridge) | MCP database gateway for LLM agents: schema discovery, read-only guardrails, and multi-statement injection defense. | Python, FastAPI, Pydantic, SQLite |
-| [Engineering portfolio](https://nithinpathikonda.github.io/) ([source](https://github.com/NithinPathikonda/NithinPathikonda.github.io)) | Personal site with technical write-ups, e.g. [What are embeddings?](https://nithinpathikonda.github.io/blogs/what-are-embeddings.html) | HTML, CSS, JavaScript |
-| [Rewove](https://play.google.com/store/apps/details?id=com.kanso.habits) | Offline-first habit tracker and focus timer built around the "never miss twice" rule. Live on Google Play (formerly Kanso). | React Native, Expo, TypeScript, Supabase |
-| [build-vocab](https://github.com/NithinPathikonda/build-vocab) | Describe an idea vaguely and get the exact professional term: 1,414 terms across 37 fields, with connections, blueprints and live demos. Also works as a skill for coding agents. | Python, JavaScript, HTML |
-| [relentless-interviewer](https://github.com/NithinPathikonda/relentless-interviewer) | Voice-first AI interviewer that can question you on your own repository, tracks weak spots and brings them back on a schedule. | Python, JavaScript |
-| [personal-open-router](https://github.com/NithinPathikonda/personal-open-router) | Local OpenAI-compatible proxy for OpenRouter free models, with spend alerts and a single secret store. | Python |
+| [Rewove](https://play.google.com/store/apps/details?id=com.kanso.habits) | **One bad day can wipe out a habit streak, and the motivation with it.** Rewove forgives one missed day and only breaks the streak after two in a row. It includes a focus timer, works offline without an account, and has optional cloud sync. Live on Google Play (formerly Kanso). | React Native, Expo, TypeScript, Supabase |
+| [build-vocab](https://github.com/NithinPathikonda/build-vocab) | **AI tools give vague results when you don't know the right term.** Describe what you mean ("it charged twice") and get the exact word ("idempotency"), what it connects to, and a sentence to give your AI. Covers 1,414 terms in 37 fields, works offline in the browser, and plugs into coding agents as a skill. | Python, JavaScript, HTML |
+| [relentless-interviewer](https://github.com/NithinPathikonda/relentless-interviewer) | **Mock interviews rarely test your own code or return to what you got wrong.** This AI interviewer talks with you by voice, asks about your actual repository, and checks answers against the code. You get a scored report, and weak spots come back after 1, 3 and 14 days until you fix them. | Python, JavaScript, SQLite, Antigravity CLI |
+| [mcp-data-bridge](https://github.com/NithinPathikonda/mcp-data-bridge) | **An AI agent with raw database access can be tricked into deleting data.** This gateway sits between the agent and a SQLite database. The agent can explore the schema and run single `SELECT` queries; stacked statements and write commands are blocked, results stop at 100 rows, and every query decision is logged. | Python, FastAPI, Pydantic, SQLite |
+| [personal-open-router](https://github.com/NithinPathikonda/personal-open-router) | **Using free AI models across many projects means copying your API key everywhere and risking a surprise bill.** This local proxy keeps the OpenRouter key in one place, works with any OpenAI-compatible client, rejects paid models and add-ons before they are sent, and alerts you if a charge ever appears. | Python, HTTPX, OpenAI SDK |
+| [Engineering portfolio](https://nithinpathikonda.github.io/) ([source](https://github.com/NithinPathikonda/NithinPathikonda.github.io)) | **My projects and experience in one place**, with plain-language explanations of AI topics, such as [What are embeddings?](https://nithinpathikonda.github.io/blogs/what-are-embeddings.html) | HTML, CSS, JavaScript |
 
 ### Stack
 
